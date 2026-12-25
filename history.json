@@ -15472,5 +15472,82 @@
         "exchangeRate": 184.66
       }
     ]
+  },
+  {
+    "time": "2026-12-25T07:01:00.533Z",
+    "data": [
+      {
+        "source": "brewing_stand",
+        "target": "opshards",
+        "base": 1.5,
+        "exchangeRate": 1.5
+      },
+      {
+        "source": "diamond_block",
+        "target": "opshards",
+        "base": 9,
+        "exchangeRate": 8.3
+      },
+      {
+        "source": "netherite_ingot",
+        "target": "opshards",
+        "base": 75,
+        "exchangeRate": 65.09
+      },
+      {
+        "source": "minecraft:paper[custom_name={extra: [{bold: 1b, color: \"gray\", italic: 0b, obfuscated: 0b, strikethrough: 0b, text: \"Gräbergemisch\", underlined: 0b}], text: \"\"},custom_model_data={floats: [626.0f]},item_name={extra: [{bold: 1b, color: \"gray\", italic: 0b, obfuscated: 0b, strikethrough: 0b, text: \"Gräbergemisch\", underlined: 0b}], text: \"\"}]",
+        "target": "opshards",
+        "base": 21,
+        "exchangeRate": 19.41
+      },
+      {
+        "source": "minecraft:paper[custom_name={extra: [{bold: 1b, color: \"#926428\", italic: 0b, obfuscated: 0b, strikethrough: 0b, text: \"Holzbündel\", underlined: 0b}], text: \"\"},custom_model_data={floats: [625.0f]},item_name={extra: [{bold: 1b, color: \"#926428\", italic: 0b, obfuscated: 0b, strikethrough: 0b, text: \"Holzbündel\", underlined: 0b}], text: \"\"}]",
+        "target": "opshards",
+        "base": 20,
+        "exchangeRate": 18.96
+      },
+      {
+        "source": "minecraft:paper[custom_name={extra: [{bold: 1b, color: \"white\", italic: 0b, obfuscated: 0b, strikethrough: 0b, text: \"Steinplatten\", underlined: 0b}], text: \"\"},custom_model_data={floats: [635.0f]},item_name={extra: [{bold: 1b, color: \"white\", italic: 0b, obfuscated: 0b, strikethrough: 0b, text: \"Steinplatten\", underlined: 0b}], text: \"\"}]",
+        "target": "opshards",
+        "base": 15,
+        "exchangeRate": 16.71
+      },
+      {
+        "source": "pumpkin_pie",
+        "target": "redcoins",
+        "base": 1,
+        "exchangeRate": 0.88
+      },
+      {
+        "source": "glistering_melon_slice",
+        "target": "redcoins",
+        "base": 0.5,
+        "exchangeRate": 0.56
+      },
+      {
+        "source": "bone_block",
+        "target": "redcoins",
+        "base": 1,
+        "exchangeRate": 0.97
+      },
+      {
+        "source": "ghast_tear",
+        "target": "redcoins",
+        "base": 2,
+        "exchangeRate": 1.71
+      },
+      {
+        "source": "book",
+        "target": "redcoins",
+        "base": 1,
+        "exchangeRate": 0.87
+      },
+      {
+        "source": "minecraft:paper[custom_name={extra: [{bold: 1b, color: \"red\", italic: 0b, obfuscated: 0b, strikethrough: 0b, text: \"Jägerbeutel\", underlined: 0b}], text: \"\"},custom_model_data={floats: [755.0f]},item_name={extra: [{bold: 1b, color: \"red\", italic: 0b, obfuscated: 0b, strikethrough: 0b, text: \"Jägerbeutel\", underlined: 0b}], text: \"\"}]",
+        "target": "opshards",
+        "base": 200,
+        "exchangeRate": 187.71
+      }
+    ]
   }
 ]
